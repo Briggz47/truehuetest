@@ -1,2 +1,0 @@
-# truehuetest
-Skin tone analyzer 
